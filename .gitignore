@@ -3,3 +3,5 @@ actuator_ctrl
 ipc_security_broker
 telemetry_client
 *.csv
+
+!results/*.csv
